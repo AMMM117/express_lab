@@ -1,17 +1,25 @@
 const express = require('express');
 const app = express(); 
 
+app.set ('view engine', 'ejs')
+app.use(express.static("public"))
+app.get('/',
+  (req, res) => {
+    console.log('Here');
+    res.render('index', { userName: "Anthony" });
+  }
+);
 app.get('/', 
     (req, res)=>{
      console.log('here');
-     res.send('Hi')
-    })
-    app.get('/potato' (req, res)=>{ 
+     res.render('index',{text:'world'})
+    });
+    app.get('/potato', (req, res)=>{ 
         res.send('here are your potatoes')
 
     })
     app.get('/status', (req, res)=>{
-        res.status(500).json(Message:"Error",)
+        res.status(500).json({Message:"Error",})
     } )
 
 
