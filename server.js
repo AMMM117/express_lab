@@ -1,6 +1,6 @@
 const express = require('express');
 const app = express(); 
-const userRouter = require('./routes/users');
+const userRouter = require('./routes/user');
 const wordsRouter = require('./routes/words');  
 
 app.set ('view engine', 'ejs')

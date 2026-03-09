@@ -1,0 +1,12 @@
+p, h1, h2 {
+  color: green;
+}
+
+h2 {
+  background-color: yellow;
+  color:red;
+}
+
+h2{
+    background-color: purple;
+}
